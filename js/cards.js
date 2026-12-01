@@ -321,7 +321,7 @@ const CARDS = [
     category: "Data Protection",
     title: "Cohesity vs Rubrik",
     subtitle: "Cyber-resilient backup at enterprise scale: efficiency and breadth against simplicity and RTO.",
-  updated: "2026-11-19",
+  updated: "2026-12-01",
     a: { vendor: "Cohesity", product: "DataProtect", color: "#14b8a6", tag: "One platform: backup, DR, cyber recovery — with global efficiency." },
     b: { vendor: "Rubrik", product: "Security Cloud", color: "#8b7cf6", tag: "Security-first backup with the simplest day-one experience." },
     features: [
@@ -461,7 +461,8 @@ const CARDS = [
         "<strong>Instant mass restore</strong>: parallel recovery of hundreds of VMs, orchestrated — not serial, not scripted.",
         "<strong>FortKnox</strong> air-gapped SaaS vault plus <strong>DataHawk</strong> ML anomaly detection, integrated not bolted on.",
         "<strong>Kasten K10</strong> for Kubernetes — the container backup your platform team already trusts.",
-        "Deploy <strong>your way</strong>: appliance, VM, cloud, or SaaS. 7x Gartner MQ Leader."
+        "Deploy <strong>your way</strong>: appliance, VM, cloud, or SaaS. 7x Gartner MQ Leader.",
+        "Nov 30, 2026: <strong>AWS Backup now runs on Cohesity</strong> — AWS Backup extended to on-premises and self-managed workloads using Cohesity's data protection technology, with unified management in AWS Backup. The hyperscaler's own backup service chose Cohesity's engine.",
       ],
       discover: [
         "If ransomware hit tonight, how long until you're fully back — hours, or days?",
