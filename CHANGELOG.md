@@ -1,4 +1,6 @@
 # Changelog
+## 2026-12-01
+- Cohesity vs Rubrik: added AWS Backup win bullet (Nov 30, 2026 — AWS Backup extends to on-premises and self-managed workloads on Cohesity technology).
 
 ## 2026-11-23
 - CrowdStrike Falcon vs Palo Alto Cortex XDR: added dated win bullet on the announced Zscaler acquisition (Nov 23, 2026).
