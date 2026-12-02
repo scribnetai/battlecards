@@ -321,7 +321,7 @@ const CARDS = [
     category: "Data Protection",
     title: "Cohesity vs Rubrik",
     subtitle: "Cyber-resilient backup at enterprise scale: efficiency and breadth against simplicity and RTO.",
-  updated: "2026-12-01",
+  updated: "2026-12-02",
     a: { vendor: "Cohesity", product: "DataProtect", color: "#14b8a6", tag: "One platform: backup, DR, cyber recovery — with global efficiency." },
     b: { vendor: "Rubrik", product: "Security Cloud", color: "#8b7cf6", tag: "Security-first backup with the simplest day-one experience." },
     features: [
@@ -419,7 +419,7 @@ const CARDS = [
       {
         label: "Autonomous recovery for AWS cloud apps",
         a: "No matching automated, application-level recovery for AWS cloud-native services announced: Cohesity's cloud story is Cloud rebuild (Terraform-validated Oct 26, 2026), which recreates declared infrastructure from code and then restores data — a different motion from Rubrik's pre-computed clean-point app recovery. Verify against current Cohesity docs before conceding the row.",
-        b: "Autonomous Business Recovery (ABR) for AWS Cloud Applications (GA Nov 10, 2026; announced at Rubrik Forward): discovers, protects, and recovers whole AWS applications — EC2, RDS, EKS, ECR, Lambda, S3 — in dependency order from a pre-computed clean point via the Preemptive Recovery Engine. The expanded detection/investigation bundle (near real-time deletion detection, blast-radius reporting, surgical recovery) is announced but not GA — expected in the coming months.",
+        b: "Autonomous Business Recovery (ABR) for AWS Cloud Applications (GA Nov 10, 2026; announced at Rubrik Forward): discovers, protects, and recovers whole AWS applications — EC2, RDS, EKS, ECR, Lambda, S3 — in dependency order from a pre-computed clean point via the Preemptive Recovery Engine. The investigation half now has a name: Blast Radius Investigation for AWS (announced Dec 1, 2026 at re:Invent) — identity-based scoping that starts from a compromised identity, maps tampered or reconfigured resources, finds the last clean restore point before the first malicious change, and builds a guided recovery plan. Still not GA — expected in the coming months.",
         edge: "b",
         note: "GA now, so it is sellable — but keep the two halves straight: ABR itself is GA, the deletion-detection/blast-radius/surgical-recovery bundle is not yet. Discovery question: 'for your AWS apps, is recovery a runbook or a button?' Make Cohesity demo the same AWS-native app (EKS + Lambda + S3) recovered as one unit, not VM by VM."
       },
@@ -657,7 +657,7 @@ const CARDS = [
     category: "Endpoint Security",
     title: "CrowdStrike Falcon vs Palo Alto Cortex XDR",
     subtitle: "The endpoint pure-play against the platform consolidator.",
-    updated: "2026-11-23",
+    updated: "2026-12-02",
     a: { vendor: "CrowdStrike", product: "Falcon", color: "#e01f26", tag: "Single-agent platform, Charlotte AI, Falcon Complete MDR." },
     b: { vendor: "Palo Alto", product: "Cortex XDR", color: "#f26522", tag: "Network+endpoint+cloud telemetry, XSIAM, Unit 42." },
     features: [
@@ -758,6 +758,7 @@ const CARDS = [
         "<strong>Next-Gen SIEM</strong>: retire the legacy SIEM on the same agent — claimed up to 50% storage cost reduction (claim).",
         "<strong>Falcon in the OpenAI Marketplace</strong> (Sept 29, 2026) — eligible OpenAI customers can buy Falcon with existing OpenAI commitments; Falcon Guardian extends runtime protection to Codex agents.",
         "<strong>Acquiring Zscaler (announced Nov 23, 2026)</strong>: ~$43.9B all-stock deal adds Zero Trust SASE and 50% of the Fortune 500 to the Falcon platform; close expected H2 FY28, so until then it is a roadmap and Falcon Flex contracting story, not a shipped integration — Palo Alto's native-network edge narrows only after close.",
+        "<strong>AWS scale (Dec 1, 2026)</strong>: passed $5B in cumulative AWS Marketplace sales (+$3B in under two years) and expanded the AWS collaboration with a multi-billion-dollar AI-security commitment — Falcon buys burn down existing AWS commitments, and AWS is a design partner for Falcon Guardian agent security.",
       ],
       discover: [
         "How are you stitching endpoint, identity, and cloud signals today — one console or several?",
