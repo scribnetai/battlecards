@@ -1,4 +1,8 @@
 # Changelog
+## 2026-12-02
+- Cohesity vs Rubrik: named Blast Radius Investigation for AWS (announced Dec 1, 2026) in the "Autonomous recovery for AWS cloud apps" row — identity-based blast-radius scoping, still pre-GA.
+- CrowdStrike Falcon vs Palo Alto Cortex XDR: added dated win bullet on AWS scale (Dec 1, 2026) — $5B cumulative AWS Marketplace sales and expanded multi-billion-dollar AWS AI-security collaboration.
+
 ## 2026-12-01
 - Cohesity vs Rubrik: added AWS Backup win bullet (Nov 30, 2026 — AWS Backup extends to on-premises and self-managed workloads on Cohesity technology).
 
