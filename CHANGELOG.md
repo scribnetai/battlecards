@@ -1,4 +1,8 @@
 # Changelog
+## 2026-12-04
+- Nutanix vs Broadcom VMware: added "Small-environment virtualization" row — Nutanix Element (announced Dec 3, 2026; GA early 2027) vs VMware vSphere Express.
+- Zscaler vs Palo Alto Prisma Access: added "Hyperscaler-native SSE (AWS VPC SSE Connect)" row — Prisma Access named AWS VPC SSE Connect launch partner (preview).
+
 ## 2026-12-02
 - Cohesity vs Rubrik: named Blast Radius Investigation for AWS (announced Dec 1, 2026) in the "Autonomous recovery for AWS cloud apps" row — identity-based blast-radius scoping, still pre-GA.
 - CrowdStrike Falcon vs Palo Alto Cortex XDR: added dated win bullet on AWS scale (Dec 1, 2026) — $5B cumulative AWS Marketplace sales and expanded multi-billion-dollar AWS AI-security collaboration.
