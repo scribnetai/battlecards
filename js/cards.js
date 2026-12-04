@@ -149,7 +149,7 @@ const CARDS = [
     category: "HCI & Virtualization",
     title: "Nutanix vs Broadcom VMware",
     subtitle: "The 2026 virtualization reset: per-node simplicity against the entrenched per-core incumbent.",
-  updated: "2026-11-10",
+  updated: "2026-12-04",
     a: { vendor: "Nutanix", product: "Cloud Platform", color: "#2f7de8", tag: "AHV included free, per-node pricing, Prism simplicity." },
     b: { vendor: "Broadcom", product: "VMware VCF", color: "#e03a3a", tag: "The full private-cloud stack — if you use all of it." },
     features: [
@@ -250,6 +250,13 @@ const CARDS = [
         b: "VM API accepted into CNCF Sandbox (Nov 9, 2026): a vendor-neutral Kubernetes API for provisioning and managing VMs across heterogeneous infrastructure providers, co-chaired Workload Conformance Working Group. VKS is the CNCF-certified Kubernetes runtime built into VCF — VMs, containers and AI workloads share the same clusters and control plane, no extra infra layer. 20+ new partner solutions validated for VKS (Datadog, Splunk, CrowdStrike Falcon, Dell PowerProtect Data Manager, Scality RING).",
         edge: "b",
         note: "Broadcom is trying to own the open standard for K8s-native VMs — that is a real story for platform-team buyers. But VM API is Sandbox-stage, not a shipped product, and VKS still means buying into VCF. Discovery question: does the customer want VMs and containers on one control plane, and are they standardizing on open K8s APIs or on one vendor's platform? NKP's answer is a complete platform, not an API standard — different layer, don't let either side claim the other's turf."
+      },
+      {
+        label: "Small-environment virtualization",
+        a: "Nutanix Element (announced Dec 3, 2026; GA early 2027): AHV + NCI right-sized for small environments — up to 4 nodes, flexible 1–200-core licensing, hyperconverged or compute-only alongside existing Dell, Everpure, Lenovo or NetApp arrays, partner-led deployment and first-line support.",
+        b: "VMware vSphere Express (GA Nov 2, 2026): a single fixed subscription SKU for up to 128 cores per customer, including vCenter Standard, ESX, Distributed Switch, vMotion, HA and vTPM 2.0 — no vSAN or DRS, one bundle max per customer, and Broadcom has not published pricing.",
+        edge: "tie",
+        note: "Same SMB battleground, opposite packaging: Nutanix sells exact-fit cores and storage choice, Broadcom sells one fixed bundle with an unpublished price. Discovery question: does the customer need just a hypervisor, or storage too — and who supports them, their VAR or Broadcom direct? Do not quote Element as shipping (early 2027) or Express as cheap (no published price)."
       }
     ],
     takeaway: "Lead with the customer's renewal date and real per-core cost. If they're a full-stack VCF shop using NSX and Aria, defend VMware and negotiate the rate. If they're a vSphere-Standard-style shop paying for bundle they don't use, Nutanix's per-node math and free AHV usually win the 3-year TCO — but only after honest migration costing.",
@@ -952,7 +959,7 @@ const CARDS = [
     category: "SASE",
     title: "Zscaler vs Palo Alto Prisma Access",
     subtitle: "The born-cloud zero-trust exchange against the PAN-OS policy cloud.",
-    updated: "2026-11-23",
+    updated: "2026-12-04",
     a: { vendor: "Zscaler", product: "Zero Trust Exchange", color: "#0090d4", tag: "Born-cloud SSE, true ZTNA, simple per-user licensing." },
     b: { vendor: "Palo Alto", product: "Prisma Access", color: "#f26522", tag: "PAN-OS policy in the cloud, native SD-WAN, platform scale. (Prisma SASE.)" },
     features: [
@@ -1018,6 +1025,13 @@ const CARDS = [
         b: "Prisma Access inline threat prevention and ZTNA policy block known exploit attempts at the gateway; no equivalent vendor-paired validated open-source remediation pipeline (verify against the latest Prisma roadmap).",
         edge: "a",
         note: "Strong talk track: 'protect now, patch later.' But Shield is Early Access and the Lightwell half is a partnership — verify GA status, packaging, and whether Lightwell remediation needs separate IBM/Red Hat licensing before quoting. Discovery question: 'How long does your patch cycle run from disclosure to deployment?'"
+      },
+      {
+        label: "Hyperscaler-native SSE (AWS VPC SSE Connect)",
+        a: "Not among AWS's Nov 29, 2026 VPC SSE Connect launch partners. The AWS path is ZPA App Connectors in the VPC plus Zero Trust Gateway via Gateway Load Balancer / PrivateLink — traffic is steered through Zscaler's own cloud, not AWS-native steering.",
+        b: "Named AWS VPC SSE Connect launch partner (preview, Nov 29, 2026); Dec 3, 2026 blog: Prisma Access, natively hosted on AWS, plugs into Transit Gateway / Cloud WAN so AWS directs user and AI-agent traffic to Prisma Access for inspection before private apps or the internet — traffic stays in AWS, up to 10 Gbps protected throughput (vendor claims).",
+        edge: "b",
+        note: "For AWS-heavy accounts this is a real architecture difference — Prisma Access rides AWS's own steering, Zscaler rides its own cloud. Discovery question: how much of the estate is AWS-native, and how many VPCs? Check the preview label: the integration is preview, not GA — get the GA date before quoting it as shipping, and ask Zscaler to show its VPC SSE Connect roadmap in return."
       },
       {
         label: "Pricing",
