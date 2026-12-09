@@ -328,7 +328,7 @@ const CARDS = [
     category: "Data Protection",
     title: "Cohesity vs Rubrik",
     subtitle: "Cyber-resilient backup at enterprise scale: efficiency and breadth against simplicity and RTO.",
-  updated: "2026-12-02",
+  updated: "2026-12-09",
     a: { vendor: "Cohesity", product: "DataProtect", color: "#14b8a6", tag: "One platform: backup, DR, cyber recovery — with global efficiency." },
     b: { vendor: "Rubrik", product: "Security Cloud", color: "#8b7cf6", tag: "Security-first backup with the simplest day-one experience." },
     features: [
@@ -450,6 +450,13 @@ const CARDS = [
         b: "DevOps Protection Enterprise Edition (announced Nov 18, 2026): anomaly detection on audit logs, blast-radius investigation across repos, commits, pipelines, pull requests and settings, and surgical recovery of only the attacker's changes from air-gapped, immutable backups. GA expected in the coming months — not shipping yet.",
         edge: "tie",
         note: "Rubrik announced the fuller workflow six days after Cohesity's preview — but both are pre-GA, so neither is sellable today. Discovery question: if a poisoned commit or stolen token hit your repos tonight, how would you roll back just the attacker's changes? Make both demo that rollback, not a backup list."
+      },
+      {
+        label: "All-flash cyber recovery appliance",
+        a: "Photon (GA Dec 8, 2026): CX10K 1U all-flash node, ~430 TB raw QLC per RU (~6 PB in 14 RU), plus QLC Accelerator software in Data Cloud. Cohesity claims up to 20x faster recovery vs its C5000/C6000 hybrid appliances, 3x density and up to 60% power savings per TB. 5th Gen AMD EPYC.",
+        b: "Rubrik r6000 appliances (2U hybrid HDD/SSD nodes, up to ~150 TB usable per node): no new all-flash appliance or recovery-acceleration launch — Rubrik's recovery pitch stays software-led (near-zero RTO, ABR clean-point recovery).",
+        edge: "a",
+        note: "Cohesity's 20x is measured against its own older hybrid gear, not Rubrik — make Cohesity demo a multi-petabyte restore at the customer's scale, not a datasheet number. The density/power angle is real leverage in AI-constrained data centers where backup competes with GPU racks for watts and floor space. Ask Rubrik what its appliance line does for recovery speed at this scale; its answer will be software, which is a legitimate counter if the customer's RTO is VM-level rather than estate-level."
       },
       {
         label: "Pricing",
