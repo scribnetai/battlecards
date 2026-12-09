@@ -1,4 +1,7 @@
 # Changelog
+## 2026-12-09
+- Cohesity vs Rubrik: added "All-flash cyber recovery appliance" row — Cohesity Photon CX10K + QLC Accelerator (GA Dec 8, 2026) vs Rubrik r6000 appliances.
+
 ## 2026-12-04
 - Nutanix vs Broadcom VMware: added "Small-environment virtualization" row — Nutanix Element (announced Dec 3, 2026; GA early 2027) vs VMware vSphere Express.
 - Zscaler vs Palo Alto Prisma Access: added "Hyperscaler-native SSE (AWS VPC SSE Connect)" row — Prisma Access named AWS VPC SSE Connect launch partner (preview).
