@@ -328,7 +328,7 @@ const CARDS = [
     category: "Data Protection",
     title: "Cohesity vs Rubrik",
     subtitle: "Cyber-resilient backup at enterprise scale: efficiency and breadth against simplicity and RTO.",
-  updated: "2026-12-09",
+  updated: "2026-12-10",
     a: { vendor: "Cohesity", product: "DataProtect", color: "#14b8a6", tag: "One platform: backup, DR, cyber recovery — with global efficiency." },
     b: { vendor: "Rubrik", product: "Security Cloud", color: "#8b7cf6", tag: "Security-first backup with the simplest day-one experience." },
     features: [
@@ -457,6 +457,13 @@ const CARDS = [
         b: "Rubrik r6000 appliances (2U hybrid HDD/SSD nodes, up to ~150 TB usable per node): no new all-flash appliance or recovery-acceleration launch — Rubrik's recovery pitch stays software-led (near-zero RTO, ABR clean-point recovery).",
         edge: "a",
         note: "Cohesity's 20x is measured against its own older hybrid gear, not Rubrik — make Cohesity demo a multi-petabyte restore at the customer's scale, not a datasheet number. The density/power angle is real leverage in AI-constrained data centers where backup competes with GPU racks for watts and floor space. Ask Rubrik what its appliance line does for recovery speed at this scale; its answer will be software, which is a legitimate counter if the customer's RTO is VM-level rather than estate-level."
+      },
+      {
+        label: "Software-defined vault on customer storage",
+        a: "FortKnox is SaaS-delivered; Cohesity deployment flexibility is appliance/VM/cloud/SaaS, with Photon (Dec 8, 2026) pushing a Cohesity all-flash appliance. No announced equivalent of vaulting onto arbitrary customer S3 with compliance-mode Object Lock — verify against current Cohesity docs.",
+        b: "Rubrik Virtual Vault (GA Dec 8, 2026): VMware and Nutanix AHV on any S3-compatible storage with Object Lock in compliance mode (Everpure, NetApp, VAST named); dual-layer immutability via Atlas append-only file system plus Object Lock, pre-initialization self-validation, and guided cluster rebuild from object storage if every VM host is destroyed, with no re-seeding. More hypervisors planned.",
+        edge: "b",
+        note: "Rubrik's counter to Photon: use storage the customer already owns instead of buying an appliance. Discovery question: what Object Lock-capable S3 is already in the estate, and have you proven with your own admin accounts that locked backups cannot be deleted or retention shortened? Make Cohesity answer the no-new-appliance case; make Rubrik prove recovery speed from customer storage, not just immutability."
       },
       {
         label: "Pricing",
@@ -966,7 +973,7 @@ const CARDS = [
     category: "SASE",
     title: "Zscaler vs Palo Alto Prisma Access",
     subtitle: "The born-cloud zero-trust exchange against the PAN-OS policy cloud.",
-    updated: "2026-12-04",
+    updated: "2026-12-10",
     a: { vendor: "Zscaler", product: "Zero Trust Exchange", color: "#0090d4", tag: "Born-cloud SSE, true ZTNA, simple per-user licensing." },
     b: { vendor: "Palo Alto", product: "Prisma Access", color: "#f26522", tag: "PAN-OS policy in the cloud, native SD-WAN, platform scale. (Prisma SASE.)" },
     features: [
@@ -1039,6 +1046,13 @@ const CARDS = [
         b: "Named AWS VPC SSE Connect launch partner (preview, Nov 29, 2026); Dec 3, 2026 blog: Prisma Access, natively hosted on AWS, plugs into Transit Gateway / Cloud WAN so AWS directs user and AI-agent traffic to Prisma Access for inspection before private apps or the internet — traffic stays in AWS, up to 10 Gbps protected throughput (vendor claims).",
         edge: "b",
         note: "For AWS-heavy accounts this is a real architecture difference — Prisma Access rides AWS's own steering, Zscaler rides its own cloud. Discovery question: how much of the estate is AWS-native, and how many VPCs? Check the preview label: the integration is preview, not GA — get the GA date before quoting it as shipping, and ask Zscaler to show its VPC SSE Connect roadmap in return."
+      },
+      {
+        label: "AI agent security",
+        a: "AI Security innovations launched Dec 9, 2026: Agent Time Machine (reconstruct/replay an agent's activity), AI Detection and Response on the Endpoint (servers/containers included), unified AI and data protection, frontier cyber-model integrations, Access Graph with endpoint AI context, and AI Guard audio attack protection via NVIDIA Nemotron 3.5 ASR. GA dates and packaging not stated in the release.",
+        b: "Prisma AIRS and Cortex agent-security positioning compete for the same agentic-AI budget; no equivalent agent-activity replay announced in Prisma Access itself — verify current Prisma AIRS/Cortex scope before conceding the row.",
+        edge: "a",
+        note: "Discovery question: which AI agents are already running, who owns them, what data can they reach — and could you reconstruct what one did yesterday? Caveat: Zscaler announced no GA dates or SKUs, so get availability in writing; do not let either side sell roadmap as shipping. In Palo Alto platformization deals, force a Prisma AIRS vs Zscaler scope comparison."
       },
       {
         label: "Pricing",
