@@ -1,4 +1,8 @@
 # Changelog
+## 2026-12-10
+- Cohesity vs Rubrik: added "Software-defined vault on customer storage" row — Rubrik Virtual Vault GA Dec 8, 2026 for VMware/Nutanix AHV on S3 Object Lock storage.
+- Zscaler vs Palo Alto Prisma Access: added "AI agent security" row — Zscaler Agent Time Machine and endpoint AI detection/response launched Dec 9, 2026 (GA/packaging unstated).
+
 ## 2026-12-09
 - Cohesity vs Rubrik: added "All-flash cyber recovery appliance" row — Cohesity Photon CX10K + QLC Accelerator (GA Dec 8, 2026) vs Rubrik r6000 appliances.
 
