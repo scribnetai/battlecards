@@ -1,4 +1,8 @@
 # Changelog
+
+## 2026-12-18
+- CrowdStrike Falcon vs Palo Alto Cortex XDR: added Dec 17 Zscaler synergy filing win bullet ($1B/30-month target, single-sensor design work).
+
 ## 2026-12-10
 - Cohesity vs Rubrik: added "Software-defined vault on customer storage" row — Rubrik Virtual Vault GA Dec 8, 2026 for VMware/Nutanix AHV on S3 Object Lock storage.
 - Zscaler vs Palo Alto Prisma Access: added "AI agent security" row — Zscaler Agent Time Machine and endpoint AI detection/response launched Dec 9, 2026 (GA/packaging unstated).
