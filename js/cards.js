@@ -678,7 +678,7 @@ const CARDS = [
     category: "Endpoint Security",
     title: "CrowdStrike Falcon vs Palo Alto Cortex XDR",
     subtitle: "The endpoint pure-play against the platform consolidator.",
-    updated: "2026-12-02",
+    updated: "2026-12-18",
     a: { vendor: "CrowdStrike", product: "Falcon", color: "#e01f26", tag: "Single-agent platform, Charlotte AI, Falcon Complete MDR." },
     b: { vendor: "Palo Alto", product: "Cortex XDR", color: "#f26522", tag: "Network+endpoint+cloud telemetry, XSIAM, Unit 42." },
     features: [
@@ -780,6 +780,7 @@ const CARDS = [
         "<strong>Falcon in the OpenAI Marketplace</strong> (Sept 29, 2026) — eligible OpenAI customers can buy Falcon with existing OpenAI commitments; Falcon Guardian extends runtime protection to Codex agents.",
         "<strong>Acquiring Zscaler (announced Nov 23, 2026)</strong>: ~$43.9B all-stock deal adds Zero Trust SASE and 50% of the Fortune 500 to the Falcon platform; close expected H2 FY28, so until then it is a roadmap and Falcon Flex contracting story, not a shipped integration — Palo Alto's native-network edge narrows only after close.",
         "<strong>AWS scale (Dec 1, 2026)</strong>: passed $5B in cumulative AWS Marketplace sales (+$3B in under two years) and expanded the AWS collaboration with a multi-billion-dollar AI-security commitment — Falcon buys burn down existing AWS commitments, and AWS is a design partner for Falcon Guardian agent security.",
+        "<strong>Zscaler synergy filing (Dec 17, 2026)</strong>: CrowdStrike targeted $1B in annualized revenue synergies within 30 months of closing and said design work is underway to run Zscaler network traffic through the Falcon sensor (vendor targets/plans, not GA) — the single-agent answer to Palo Alto native network telemetry, but only after a likely calendar-2027 close.",
       ],
       discover: [
         "How are you stitching endpoint, identity, and cloud signals today — one console or several?",
