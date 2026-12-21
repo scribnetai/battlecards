@@ -149,7 +149,7 @@ const CARDS = [
     category: "HCI & Virtualization",
     title: "Nutanix vs Broadcom VMware",
     subtitle: "The 2026 virtualization reset: per-node simplicity against the entrenched per-core incumbent.",
-  updated: "2026-12-04",
+  updated: "2026-12-21",
     a: { vendor: "Nutanix", product: "Cloud Platform", color: "#2f7de8", tag: "AHV included free, per-node pricing, Prism simplicity." },
     b: { vendor: "Broadcom", product: "VMware VCF", color: "#e03a3a", tag: "The full private-cloud stack — if you use all of it." },
     features: [
@@ -273,6 +273,7 @@ const CARDS = [
         "<strong>Oct 19, 2026 — Strategix 'Customer Zero'</strong>: a 15-year VMware partner cut from Broadcom's VCSP programme is migrating its own multi-tenant production cloud to Nutanix and publishing the field data — sizing on real usage (not allocation) cut the server count ~2/3 vs lift-and-shift, and when Broadcom withdrew public access to a component the standard migration tooling relied on, Nutanix shipped a new Move method that does not need it.",
         "<strong>Nov 2026 — NHS North East London ICB exits VMware + NetApp for Nutanix</strong>: 22 NetApp nodes consolidated to eight Nutanix nodes on Nutanix Cloud Infrastructure, citing cost savings and single-pane management — a public-sector consolidation story, not just a hypervisor swap.",
         "<strong>Nov 5, 2026 — Expedient adds multitenant cloud on Nutanix</strong>: the first Nutanix Premier Service Provider now offers a fully managed multitenant cloud on Nutanix SP Central — same AHV platform across multitenant, dedicated, edge and DR — lowering the managed-cloud on-ramp for smaller customers VMware's VCSP changes stranded.",
+        "<strong>Dec 18, 2026 — U.S. Army $820M virtualization IDIQ</strong>: Nutanix, Red Hat and BrainGu won places on a firm-fixed-price multiple-award IDIQ for commercial virtualization in Army enterprise hosting (seven bids; awardees compete per task order through Dec 2031; $820M is a shared ceiling, not booked revenue). VMware/Broadcom is not an awardee, and Nutanix AOS/AHV/Files sit on the DoD Approved Products List. Reference material for competitive-bid conversations at VMware renewal — state the ceiling caveat before the customer does.",
       ],
       discover: [
         "What are you actually paying per core under VCF — list or negotiated?",
