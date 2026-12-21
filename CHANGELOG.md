@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-21
+- Nutanix vs Broadcom VMware: added Dec 18 U.S. Army $820M virtualization IDIQ win bullet (shared ceiling, task-order competition) to the Nutanix case; card updated date bumped.
+
 ## 2026-12-18
 - CrowdStrike Falcon vs Palo Alto Cortex XDR: added Dec 17 Zscaler synergy filing win bullet ($1B/30-month target, single-sensor design work).
 
