@@ -679,7 +679,7 @@ const CARDS = [
     category: "Endpoint Security",
     title: "CrowdStrike Falcon vs Palo Alto Cortex XDR",
     subtitle: "The endpoint pure-play against the platform consolidator.",
-    updated: "2026-12-18",
+    updated: "2026-12-25",
     a: { vendor: "CrowdStrike", product: "Falcon", color: "#e01f26", tag: "Single-agent platform, Charlotte AI, Falcon Complete MDR." },
     b: { vendor: "Palo Alto", product: "Cortex XDR", color: "#f26522", tag: "Network+endpoint+cloud telemetry, XSIAM, Unit 42." },
     features: [
@@ -745,6 +745,13 @@ const CARDS = [
         b: "No equivalent announced pre-deployment agent-testing or post-hoc agent-observability product; the Cortex agent story centers on XDR One endpoint inventory and guardrails (see the 'Agentic endpoint security' row).",
         edge: "a",
         note: "Sell the lifecycle, not just the runtime: test before deploy, enforce live, explain afterward. Discovery question: when a regulator asks what an agent did last week, what evidence do you produce today? Do not quote Falcon Observe or Dreadnode testing as GA — Q4 FY27 is the vendor's own timeline."
+      },
+      {
+        label: "Continuous offensive validation (Terra Security)",
+        a: "No equivalent continuous agentic pentesting/red-team product announced; Falcon's offensive-adjacent story is pre-deployment agent testing (Dreadnode, expected GA Q4 FY27) and managed threat hunting.",
+        b: "Intent to acquire Terra Security announced Dec 23, 2026: agent swarms continuously test web, API, AI, cloud, identity and network surfaces, chain exploitable paths, deploy virtual patches and retest, with guardrails, tenant kill switch and human-in-the-loop supervision (vendor claims). Available now via Unit 42 Continuous Frontier AI Defense; native Cortex integration only after close, expected fiscal Q3 2027. Terms undisclosed (~$550M reported, unconfirmed).",
+        edge: "b",
+        note: "Discovery question: when was your last pentest, and what changed since? Annual point-in-time testing is Terra's target. Do not quote Cortex-native Terra as GA - today it is a Unit 42 service or standalone; get close/integration dates in writing and ask CrowdStrike what its continuous-validation answer is."
       },
       {
         label: "Pricing transparency",
@@ -975,7 +982,7 @@ const CARDS = [
     category: "SASE",
     title: "Zscaler vs Palo Alto Prisma Access",
     subtitle: "The born-cloud zero-trust exchange against the PAN-OS policy cloud.",
-    updated: "2026-12-10",
+    updated: "2026-12-25",
     a: { vendor: "Zscaler", product: "Zero Trust Exchange", color: "#0090d4", tag: "Born-cloud SSE, true ZTNA, simple per-user licensing." },
     b: { vendor: "Palo Alto", product: "Prisma Access", color: "#f26522", tag: "PAN-OS policy in the cloud, native SD-WAN, platform scale. (Prisma SASE.)" },
     features: [
@@ -1055,6 +1062,13 @@ const CARDS = [
         b: "Prisma AIRS and Cortex agent-security positioning compete for the same agentic-AI budget; no equivalent agent-activity replay announced in Prisma Access itself — verify current Prisma AIRS/Cortex scope before conceding the row.",
         edge: "a",
         note: "Discovery question: which AI agents are already running, who owns them, what data can they reach — and could you reconstruct what one did yesterday? Caveat: Zscaler announced no GA dates or SKUs, so get availability in writing; do not let either side sell roadmap as shipping. In Palo Alto platformization deals, force a Prisma AIRS vs Zscaler scope comparison."
+      },
+      {
+        label: "AWS Bedrock AgentCore guardrails",
+        a: "Zscaler AI Guard is a launch provider for third-party guardrails in Amazon Bedrock AgentCore policy (GA detailed Dec 24, 2026): prompts, responses and tool interactions checked at the AgentCore gateway, deterministic allow/deny by AgentCore, bring-your-own Zscaler license, fail-closed on provider error/timeout (AWS statements).",
+        b: "Prisma AIRS is not among the five AgentCore launch guardrail providers (Check Point, Netskope, Rubrik, SentinelOne, Zscaler; CrowdStrike planned) - verify current Prisma AIRS/AWS integration status before conceding.",
+        edge: "a",
+        note: "For AWS agent builders this is a licensing-leverage row: existing Zscaler AI Guard spend plugs into gateway policy without per-agent code. Discovery: who owns agent policy, and can production paths tolerate synchronous-check latency and fail-closed denies? Test in logs-only mode first, per AWS guidance."
       },
       {
         label: "Pricing",
