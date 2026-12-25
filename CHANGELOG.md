@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25
+- CrowdStrike Falcon vs Palo Alto Cortex XDR: added Continuous offensive validation (Terra Security) row.
+- Zscaler vs Palo Alto Prisma Access: added AWS Bedrock AgentCore guardrails row.
+
+
 ## 2026-12-21
 - Nutanix vs Broadcom VMware: added Dec 18 U.S. Army $820M virtualization IDIQ win bullet (shared ceiling, task-order competition) to the Nutanix case; card updated date bumped.
 
